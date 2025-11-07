@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="16dp"
+        tools:context=".MainActivity">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Главное меню"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <Button android:id="@+id/btnScreen1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1. Ввод текста" android:layout_marginTop="8dp"/>
+        <Button android:id="@+id/btnScreen2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2. Картинка и элементы" android:layout_marginTop="8dp"/>
+        <Button android:id="@+id/btnScreen3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="3. Таблица (RecyclerView)" android:layout_marginTop="8dp"/>
+        <Button android:id="@+id/btnScreen4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="4. Радиокнопки" android:layout_marginTop="8dp"/>
+        <Button android:id="@+id/btnScreen5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="5. Переключатели" android:layout_marginTop="8dp"/>
+        <Button android:id="@+id/btnScreen6" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="6. Кнопки с картинками" android:layout_marginTop="8dp"/>
+        <Button android:id="@+id/btnScreen7" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="7. Дополнительные элементы" android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>

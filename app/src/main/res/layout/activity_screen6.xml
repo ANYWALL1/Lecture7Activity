@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <ImageButton
+        android:id="@+id/imageButtonFavorite"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/btn_star_big_on"
+        android:contentDescription="Избранное"/>
+
+    <ImageButton
+        android:id="@+id/imageButtonSave"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:src="@android:drawable/ic_menu_save"
+        android:contentDescription="Сохранить"/>
+
+    <ImageButton
+        android:id="@+id/imageButtonDelete"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/ic_menu_delete"
+        android:contentDescription="Удалить"/>
+</LinearLayout>

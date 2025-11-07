@@ -1,0 +1,22 @@
+# IDE files
+.idea/
+*.iml
+.gradle/
+local.properties
+.DS_Store
+
+# Build files
+build/
+captures/
+.cxx/
+
+# Generated files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Keystore files
+*.jks
+*.keystore

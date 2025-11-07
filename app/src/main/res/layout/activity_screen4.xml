@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/questionText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выберите способ доставки:"
+        android:textSize="18sp"/>
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp">
+
+        <RadioButton android:id="@+id/radioCourier" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Курьер" />
+        <RadioButton android:id="@+id/radioPickup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Самовывоз" />
+        <RadioButton android:id="@+id/radioPost" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Почта" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/selectionResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Ваш выбор: не сделан"
+        android:textSize="16sp"/>
+</LinearLayout>
